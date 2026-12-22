@@ -25,6 +25,6 @@ def sat_subset(idxs):
 unsat6=[]
 for c in itertools.combinations(range(9),6):
     if not sat_subset(c): unsat6.append(tuple(sorted(x+1 for x in c)))
-print(f"UNSAT 6-subsets found: {unsat6}  (paper: unique {2,3,4,6,7,8})  {'PASS' if unsat6==[(2,3,4,6,7,8)] else 'FAIL'}")
+print(f"UNSAT 6-subsets found: {unsat6}  (paper: unique {{2,3,4,6,7,8}})  {'PASS' if unsat6==[(2,3,4,6,7,8)] else 'FAIL'}")
 # sanity: witness uniqueness via Theorem 4 logic re-verified
-print(f"v_S in {2t,-t} with t=1: {all(x in (2,-1) for x in vS_paper)}")
+print(f"v_S in {{2t,-t}} with t=1: {all(x in (2,-1) for x in vS_paper)}")

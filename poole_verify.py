@@ -236,7 +236,7 @@ def sat_subset(A,idxs):
 core=[1,2,3,5,6,7]  # 1-based {2,3,4,6,7,8}; original session mistranscribed as [1,2,3,4,6,7]  # 0-based for clauses {2,3,4,6,7,8} (1-based)
 core_sat=sat_subset(AU,core)
 all5=all(sat_subset(AU,list(c)) for c in itertools.combinations(range(9),5))
-print(f"  6-clause core {2,3,4,6,7,8} UNSAT: {'PASS' if not core_sat else 'FAIL'}")
+print(f"  6-clause core {{2,3,4,6,7,8}} UNSAT: {'PASS' if not core_sat else 'FAIL'}")
 print(f"  every 5-subset SAT (so core is minimum): {'PASS' if all5 else 'FAIL'}")
 
 print()
